@@ -1,0 +1,6 @@
+{
+  "name": "IELTS Speaking Assistant",
+  "description": "An intelligent idea bank and architect for IELTS Speaking Part 3, specializing in CEFR B1-B2 levels with structured PEE outlines, vocabulary, and fluency tips.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
